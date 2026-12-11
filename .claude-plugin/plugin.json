@@ -1,7 +1,7 @@
 {
   "name": "biblioteca-normativa-quadrart",
   "displayName": "Biblioteca normativă Quadrart",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Legislația României și actele UE aplicabile, în forma în vigoare: Claude caută în Biblioteca normativă Quadrart, citește articolul, citează doar ce a citit și își verifică răspunsul înainte să-l dea. Accesul se face cu cont Quadrart. Biblioteca dă textul legii și informații generale despre el. Răspunsurile nu sunt consultanță juridică profesională și nu țin locul unui avocat sau al altui specialist autorizat; pentru situația ta concretă, cere părerea unui profesionist.",
   "author": {
     "name": "Quadrart Wave S.R.L.",

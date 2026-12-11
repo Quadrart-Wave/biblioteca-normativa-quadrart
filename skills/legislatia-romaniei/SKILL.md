@@ -27,7 +27,7 @@ O căutare pe fiecare parte a întrebării: condiții, termene, excepții, sanc�
 
 `legaturi` arată excepțiile și derogările din alte acte: citești ambele texte înainte să te bazezi pe o legătură; „propusa” înseamnă neconfirmată. Graful nu are toate derogările implicite, deci lipsa unei legături nu înseamnă „fără derogări”. Atenționările din rezultat (hotărâri judecătorești, modificări neintegrate, natura textului) le transmiți omului.
 
-La normative, un punct mai adânc decât împărțirea bibliotecii (de exemplu pct. 5.3.4.2.3 din P 100-1/2013) vine ca punctul care îl cuprinde, întreg: `citare` e „pct. L (în pct. P)”, `punct_cerut` e L, `pozitie` e caracterul din `text` unde începe titlul lui L (fără valoare când pagina servită nu e cea a titlului), iar `nota_eticheta` spune unde începe. O valoare sau o frază din `text` e a lui L numai dacă stă după `pozitie` și înaintea titlului următor; restul e al pct. P.
+La normative, un punct mai adânc decât împărțirea bibliotecii (de exemplu un punct de pe nivelul al cincilea din P 100-1/2013) vine ca punctul care îl cuprinde, întreg: `citare` e „pct. L (în pct. P)”, `punct_cerut` e L, `pozitie` e caracterul din `text` unde începe titlul lui L (fără valoare când pagina servită nu e cea a titlului), iar `nota_eticheta` spune unde începe. O valoare sau o frază din `text` e a lui L numai dacă stă după `pozitie` și înaintea titlului următor; restul e al pct. P.
 
 ## 3. Redă întreagă partea care contează
 
