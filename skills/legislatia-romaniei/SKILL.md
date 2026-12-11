@@ -9,7 +9,7 @@ Legea se schimbă des. Orice regulă de lege din răspuns vine din bibliotecă, 
 
 ## 0. Biblioteca e legată?
 
-Uneltele bibliotecii au numele terminate în `normative_cauta`, `normative_citeste_articol`, `normative_verifica_text`, `normative_acoperire` (în claude.ai cu un prefix, de exemplu `mcp__<id>__normative_cauta`). Dacă sunt doar numite, le încarci cu căutarea de unelte, după nume.
+Uneltele bibliotecii au numele terminate în `normative_cauta`, `normative_citeste_articol`, `normative_verifica_text`, `normative_acoperire` (în unele aplicații Claude, numele au un prefix în față). Dacă sunt doar numite, le încarci cu căutarea de unelte, după nume.
 
 Dacă uneltele lipsesc cu totul, îi spui omului să lege biblioteca din fila **Connectors** a pluginului „Biblioteca normativă Quadrart” (Customize › Plugins), cu contul primit de la Quadrart; pe un cont de firmă, conectorul îl adaugă administratorul. Până atunci nu răspunzi din memorie la ce spune legea.
 
@@ -19,7 +19,7 @@ Dacă uneltele lipsesc cu totul, îi spui omului să lege biblioteca din fila **
 - `intrebare`: întrebarea omului sau cuvintele-cheie;
 - `termeni`, când omul vorbește în cuvinte de zi cu zi: aceeași întrebare cu termenii legii (actul, noțiunea juridică). Se caută amândouă: cu cuvintele omului căutarea poate rata articolul, cu termenii legii îl găsește;
 
-O căutare pe fiecare parte a întrebării: condiții, termene, excepții, sancțiuni, căi de atac. Cauți și regimurile vecine (TVA lângă impozit, amenda lângă obligație). Înainte să spui că un act lipsește, întrebi `normative_acoperire` cu `act=...`; abia apoi spui „nu e în bibliotecă”. Web-ul doar pentru ce lipsește, pentru stadiul aplicării sau pentru știri, marcat ca atare.
+O căutare pe fiecare parte a întrebării: condiții, termene, excepții, sancțiuni, căi de atac. Cauți și regimurile vecine (TVA lângă impozit, amenda lângă obligație). Înainte să spui că un act lipsește, întrebi `normative_acoperire` cu parametrul `act`; abia apoi spui „nu e în bibliotecă”. Web-ul doar pentru ce lipsește, pentru stadiul aplicării sau pentru știri, marcat ca atare.
 
 ## 2. Citește
 
