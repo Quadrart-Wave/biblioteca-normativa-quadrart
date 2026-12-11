@@ -53,6 +53,6 @@ Serverul ține un jurnal al acestor apeluri, legat de cont. Din textele verifica
 
 ## Versiunea
 
-0.1.5. Versiunile noi le trimite Quadrart, împreună cu felul în care se înlocuiesc.
+0.1.6. Versiunile noi le trimite Quadrart, împreună cu felul în care se înlocuiesc.
 
 Pluginul e proprietatea Quadrart și se folosește doar cu acordul Quadrart (vezi `LICENSE`).
