@@ -20,9 +20,9 @@ Accesul se face cu cont Quadrart: office@quadrart.ro.
 1. În Claude: **Customize › Plugins › Add › Upload plugin** și alegi fișierul `biblioteca-normativa-quadrart.zip`, fără să-l dezarhivezi.
 2. Deschizi pluginul, fila **Connectors**, și apeși **Connect** la „biblioteca-normativa”.
 3. Intri cu utilizatorul și parola primite și accepți accesul pentru Claude; la prima intrare ți se pot cere și termenii de folosire. Biblioteca apare **Connected**.
-4. **Lași Claude să folosească biblioteca fără să te întrebe.** În aceeași filă **Connectors**, la „biblioteca-normativa”, **Tool permissions › Always allow**. Altfel Claude îți cere aprobarea la fiecare căutare și citire.
+La prima folosire, Claude îți cere acordul pentru fiecare unealtă a bibliotecii, pe măsură ce are nevoie de ea. Cele trei de care are nevoie la orice întrebare sunt `normative_cauta` (caută în bibliotecă), `normative_citeste_articol` (citește un articol) și `normative_verifica_text` (compară un text cu articolele citate în el).
 
-Pe un cont Team sau Enterprise, administratorul (Owner) adaugă întâi conectorul pentru firmă; fiecare om face apoi pașii 2-4 cu contul lui.
+Pe un cont Team sau Enterprise, administratorul (Owner) adaugă întâi conectorul pentru firmă; fiecare om face apoi pașii 2 și 3 cu contul lui.
 
 ## Ce trebuie să fie pornit
 
@@ -34,6 +34,8 @@ Dacă pluginul nu pare să lucreze, verifici:
 ## Cum îl folosești
 
 Întrebi cum ai întreba un coleg, și în cuvinte de zi cu zi. De regulă, Claude pornește singur skill-ul când întrebarea e despre lege; îl poți chema și tu, scriind `/` în conversație și alegându-l din listă. Dacă biblioteca nu e legată, Claude îți spune să faci pașii 2 și 3, în loc să răspundă din memorie.
+
+Biblioteca dă textul legii și informații generale despre el. Răspunsurile nu sunt consultanță juridică profesională și nu țin locul unui avocat sau al altui specialist autorizat; pentru situația ta concretă, cere părerea unui profesionist.
 
 ## Ce date trimite
 
@@ -51,6 +53,6 @@ Serverul ține un jurnal al acestor apeluri, legat de cont. Din textele verifica
 
 ## Versiunea
 
-0.1.1. Versiunile noi le trimite Quadrart, împreună cu felul în care se înlocuiesc.
+0.1.2. Versiunile noi le trimite Quadrart, împreună cu felul în care se înlocuiesc.
 
 Pluginul e proprietatea Quadrart și se folosește doar cu acordul Quadrart (vezi `LICENSE`).
